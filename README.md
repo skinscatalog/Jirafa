@@ -1,12 +1,14 @@
-# Mamut
+<p align="center"><img src="images/jirafa.png" width="120" alt="Jirafa"></p>
 
-Mamut exports the League of Legends skins you own and copies the collection to your clipboard, ready to paste on [Skins Catalog](https://skinscatalog.com/).
+# Jirafa
 
-## 1. Run Mamut with League of Legends open
+Jirafa exports the League of Legends skins you own and copies the collection to your clipboard, ready to paste on [Skins Catalog](https://skinscatalog.com/).
 
-Install [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH"), open League of Legends, log in and double-click `mamut.bat`.
+## 1. Run Jirafa with League of Legends open
 
-![Mamut copies your collection to the clipboard](images/1-export.png)
+Install [Python 3](https://www.python.org/downloads/) (tick "Add python.exe to PATH"), open League of Legends, log in and double-click `jirafa.bat`.
+
+![Jirafa copies your collection to the clipboard](images/1-export.png)
 
 ## 2. Paste it on Skins Catalog
 
@@ -22,8 +24,8 @@ Your skins are marked and your total is shown at the top. Filter by owned or mis
 
 ## Is it safe?
 
-Mamut only reads your skin inventory from the League client running on your own PC (`/lol-inventory/v2/inventory/CHAMPION_SKIN` on 127.0.0.1). It sends nothing anywhere. `mamut.bat` is plain text: open it with Notepad to read everything it does.
+Jirafa only reads your skin inventory from the League client running on your own PC (`/lol-inventory/v2/inventory/CHAMPION_SKIN` on 127.0.0.1). It sends nothing anywhere. `jirafa.bat` is plain text: open it with Notepad to read everything it does.
 
 ## Options
 
-`mamut.bat` runs the Python script inside it with `--format collection`. Other formats: `raw`, `table`, `csv`, and `--lockfile <path>` if League is installed somewhere else.
+`jirafa.bat` runs the Python script inside it with `--format collection`. Other formats: `raw`, `table`, `csv`, and `--lockfile <path>` if League is installed somewhere else.
