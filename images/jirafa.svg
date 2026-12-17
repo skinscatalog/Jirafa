@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="fur" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ffe08a"/>
+      <stop offset=".6" stop-color="#f7bf45"/>
+      <stop offset="1" stop-color="#d9932a"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#c9772e"/>
+      <stop offset="1" stop-color="#9a531c"/>
+    </radialGradient>
+    <radialGradient id="muzzle" cx="45%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#fff3d6"/>
+      <stop offset="1" stop-color="#f1d39a"/>
+    </radialGradient>
+    <linearGradient id="horn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b8692a"/>
+      <stop offset="1" stop-color="#8a4a1c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="128" cy="240" rx="62" ry="9" fill="#000" opacity=".18"/>
+  <!-- cuello y cuerpo -->
+  <path d="M96 150 C92 190 88 214 84 236 L172 236 C168 214 164 190 160 150 Z" fill="url(#fur)"/>
+  <ellipse cx="108" cy="190" rx="10" ry="12" fill="url(#spot)"/>
+  <ellipse cx="146" cy="176" rx="9" ry="10" fill="url(#spot)"/>
+  <ellipse cx="132" cy="214" rx="12" ry="10" fill="url(#spot)"/>
+  <path d="M100 236 C104 220 112 212 128 212" fill="none" stroke="#d9932a" stroke-width="0"/>
+  <!-- crin -->
+  <path d="M160 150 C170 170 172 200 174 236" fill="none" stroke="#a85a20" stroke-width="9" stroke-linecap="round"/>
+  <!-- cuernos (osiconos) -->
+  <path d="M98 64 L92 30" stroke="url(#horn)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M158 64 L164 30" stroke="url(#horn)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="91" cy="27" r="10" fill="#8a4a1c"/>
+  <circle cx="165" cy="27" r="10" fill="#8a4a1c"/>
+  <circle cx="88" cy="24" r="3.5" fill="#c98a4e"/>
+  <circle cx="162" cy="24" r="3.5" fill="#c98a4e"/>
+  <!-- orejas -->
+  <ellipse cx="62" cy="86" rx="24" ry="12" transform="rotate(-25 62 86)" fill="url(#fur)"/>
+  <ellipse cx="64" cy="86" rx="13" ry="6" transform="rotate(-25 64 86)" fill="#f4a3a3"/>
+  <ellipse cx="194" cy="86" rx="24" ry="12" transform="rotate(25 194 86)" fill="url(#fur)"/>
+  <ellipse cx="192" cy="86" rx="13" ry="6" transform="rotate(25 192 86)" fill="#f4a3a3"/>
+  <!-- cabeza -->
+  <path d="M128 52 C170 52 182 84 180 112 C178 140 166 160 128 162 C90 160 78 140 76 112 C74 84 86 52 128 52 Z" fill="url(#fur)"/>
+  <ellipse cx="102" cy="74" rx="11" ry="8" fill="url(#spot)" opacity=".9"/>
+  <ellipse cx="160" cy="80" rx="8" ry="7" fill="url(#spot)" opacity=".9"/>
+  <!-- hocico -->
+  <ellipse cx="128" cy="138" rx="40" ry="26" fill="url(#muzzle)"/>
+  <ellipse cx="114" cy="134" rx="4.5" ry="3.5" fill="#7a4a2a"/>
+  <ellipse cx="142" cy="134" rx="4.5" ry="3.5" fill="#7a4a2a"/>
+  <path d="M116 148 Q128 156 140 148" fill="none" stroke="#7a4a2a" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- ojos -->
+  <ellipse cx="104" cy="104" rx="11" ry="13" fill="#2b1d14"/>
+  <ellipse cx="152" cy="104" rx="11" ry="13" fill="#2b1d14"/>
+  <circle cx="108" cy="99" r="4.5" fill="#fff"/>
+  <circle cx="156" cy="99" r="4.5" fill="#fff"/>
+  <circle cx="101" cy="109" r="2" fill="#fff" opacity=".8"/>
+  <circle cx="149" cy="109" r="2" fill="#fff" opacity=".8"/>
+  <!-- mejillas -->
+  <ellipse cx="88" cy="124" rx="9" ry="5.5" fill="#f28c8c" opacity=".55"/>
+  <ellipse cx="168" cy="124" rx="9" ry="5.5" fill="#f28c8c" opacity=".55"/>
+  <!-- brillo -->
+  <ellipse cx="112" cy="64" rx="18" ry="7" fill="#fff" opacity=".35" transform="rotate(-12 112 64)"/>
+</svg>
